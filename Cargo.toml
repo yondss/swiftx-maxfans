@@ -1,1 +1,12 @@
+[package]
+name = "steam_watcher"
+version = "0.1.0"
+edition = "2021"
 
+[dependencies]
+winreg = "0.55"
+
+[profile.release]
+opt-level = "z"
+lto = true
+strip = true

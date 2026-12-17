@@ -40,10 +40,10 @@ fn main() {
 
             if current_id != 0 && last_id == 0 {
                 // Saat game mulai berjalan
-                run_ec_probe("034", "000");
+                run_ec_probe("034", "008");
             } else if current_id == 0 && last_id != 0 {
                 // Saat sesi game berakhir
-                run_ec_probe("034", "008");
+                run_ec_probe("034", "000");
             }
 
             last_id = current_id;
